@@ -33,6 +33,7 @@ Add the same flake ref to your system flake:
 
 ```nix
 inputs.sunbird-flake.url = "github:Yuna404/SunbirdFlake";
+inputs.nixpkgs.follows = "nixpkgs";
 ```
 
 Add `inputs.sunbird-flake.nixosModules.default` to your system modules and set:
