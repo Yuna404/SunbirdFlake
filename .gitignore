@@ -1,0 +1,10 @@
+/result
+/result-*
+__pycache__/
+*.pyc
+*.so
+*.distro
+*.AppImage
+*.log
+*.jsonl
+.env

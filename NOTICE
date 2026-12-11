@@ -1,0 +1,10 @@
+SunbirdFlake is an independent community project licensed under the EUPL-1.2.
+
+Sunbird, its Linux installer, and its update metadata are maintained by the
+Sunbird contributors: https://github.com/sunbird-tools/sunbird (EUPL-1.2).
+The compatibility package follows their public Linux distribution layout and
+downloads their unmodified loader and manifest at runtime. Neither upstream
+project source nor a Discord distribution is bundled here.
+
+Sunbird and Discord names identify the upstream projects. No affiliation
+or endorsement is implied.
