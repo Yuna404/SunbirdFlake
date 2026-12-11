@@ -11,10 +11,10 @@ jobs:
   x86_64-linux:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da7640c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: cachix/install-nix-action@382a9ed9481c7f94f68b72ef105b3417c73877 # v32.1.0
+      - uses: cachix/install-nix-action@13d8dd58da0234aa297dedd986986ccb8e7f3e24 # v32.1.0
       - run: nix fmt -- --check flake.nix nix/*.nix
       - run: nix flake check --no-update-lock-file --print-build-logs
       - run: nix build --no-update-lock-file --no-link .#install .#update .#rollback .#stable .#beta .#doctor .#memory
